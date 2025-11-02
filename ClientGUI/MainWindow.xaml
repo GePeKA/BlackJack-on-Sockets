@@ -1,0 +1,22 @@
+﻿<Window x:Class="ClientGUI.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ClientGUI"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Window.Background>
+        <ImageBrush ImageSource="Images\Background.jpg"></ImageBrush>
+    </Window.Background>
+    
+    <Grid>
+        <Border MinWidth="200" Margin="100,30,100,30" MinHeight="200" MaxWidth="500" VerticalAlignment="Center" Padding="20" CornerRadius="50" Background="LightGray">
+            <StackPanel x:Name="mainStack" Orientation="Vertical" Background="LightGray">
+                <TextBlock Text="Введите свое имя" FontSize ="30" FontWeight="ExtraBold" Margin="20" HorizontalAlignment="Center" FontFamily="Tahoma"></TextBlock>
+                <TextBox x:Name ="textBox" Margin ="20, 50" MinWidth="300" MinHeight="50" MaxWidth="350" Cursor="IBeam" FontSize="20" VerticalContentAlignment="Center"/>
+                <Button x:Name="button" MinHeight="40" MaxWidth ="300" Content="Подключиться к игре" FontSize="20" FontWeight="SemiBold" Click="ConnectToGame"  Background="LawnGreen"></Button>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>
